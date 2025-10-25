@@ -15,12 +15,14 @@ s.send(username.encode())
 
 while True:
 
-  print("Mensaje: ", end="")
+  print("Mensaje (press ENTER to exit): ", end="")
   mensaje = input()
 
   s.send(mensaje.encode())
 
   if mensaje == '':
     break
+
+
 
 s.close()
